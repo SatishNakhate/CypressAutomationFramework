@@ -1,0 +1,15 @@
+{
+  "name": "cyautomation",
+  "version": "1.0.0",
+  "description": "cyautomation",
+  "license": "ISC",
+  "author": "Satish",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "cypress": "^15.8.0"
+  }
+}
